@@ -665,17 +665,6 @@
       ]
     },
     {
-      "token": "GoogleMessages",
-      "vendor": "Google",
-      "purpose": "preview",
-      "sources": [
-        "googlebot",
-        "google-special",
-        "google-fetchers",
-        "google-agents"
-      ]
-    },
-    {
       "token": "Google Web Preview",
       "vendor": "Google",
       "purpose": "preview",
@@ -2002,6 +1991,12 @@
       "vendor": "",
       "purpose": "ai",
       "sources": []
+    }
+  ],
+  "ignore": [
+    {
+      "match": "Facebot Twitterbot/1.0",
+      "notes": "iMessage and Google Messages link previews, sent from the user's device with bot names in the user agent"
     }
   ]
 }

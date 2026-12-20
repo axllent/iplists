@@ -31,6 +31,10 @@ An agent identifies **what** a request claims to be, by user agent. Each agent h
 
 An agent's sources must belong to the same vendor as the agent. Google and DuckDuckGo send bots from any of their lists (for example Storebot-Google from Google's user-triggered fetcher ranges), so their agents list all of the vendor's sources. OpenAI and Perplexity keep each bot to its own list.
 
+### Ignore
+
+Some apps put bot names in their user agent so that websites serve them link previews, while the request comes from the user's own device. iMessage and Google Messages, for example, send `facebookexternalhit/1.1 Facebot Twitterbot/1.0`. Each `ignore` entry has a `match` and `notes`: a user agent that contains any `match` (case-insensitive, anywhere in the string) names no agent, so it is neither verified nor fake.
+
 ### Purposes
 
 `search`, `ai`, `ads`, `preview`, `monitoring`, `integration`, `archive` and `other`. The descriptions are in the file.

@@ -34,6 +34,10 @@ type manifest struct {
 		Docs    string   `json:"docs"`
 		Notes   string   `json:"notes"`
 	} `json:"agents"`
+	Ignore []struct {
+		Match string `json:"match"`
+		Notes string `json:"notes"`
+	} `json:"ignore"`
 }
 
 func TestServicesManifest(t *testing.T) {
@@ -122,6 +126,21 @@ func TestServicesManifest(t *testing.T) {
 			if vendor != a.Vendor {
 				t.Errorf("agent %q: vendor %q differs from source %q vendor %q", a.Token, a.Vendor, id, vendor)
 			}
+		}
+	}
+
+	matches := map[string]bool{}
+	for _, ig := range m.Ignore {
+		if ig.Match == "" || ig.Match != strings.TrimSpace(ig.Match) {
+			t.Errorf("ignore %q: match must be non-empty without surrounding spaces", ig.Match)
+		}
+		lc := strings.ToLower(ig.Match)
+		if matches[lc] {
+			t.Errorf("ignore %q: duplicate match (case-insensitive)", ig.Match)
+		}
+		matches[lc] = true
+		if ig.Notes == "" {
+			t.Errorf("ignore %q: notes are required (say which client sends it)", ig.Match)
 		}
 	}
 }
