@@ -280,7 +280,7 @@
       "notes": "Also used for Apple AI training unless opted out with the robots.txt token Applebot-Extended"
     },
     {
-      "token": "bingbot",
+      "token": "Bingbot",
       "vendor": "Microsoft",
       "purpose": "search",
       "sources": [
