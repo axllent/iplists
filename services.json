@@ -1,0 +1,2007 @@
+{
+  "version": 1,
+  "description": "Known services and bots: which IP lists identify a vendor, and which user agents state a purpose. See README.md.",
+  "purposes": {
+    "search": "Search engine crawler",
+    "ai": "AI crawler, assistant or agent",
+    "ads": "Advertising crawler or ad quality checks",
+    "preview": "Link previews and unfurling",
+    "monitoring": "Uptime and performance monitoring",
+    "integration": "Webhooks and service integrations",
+    "archive": "Web archiving and reference checking",
+    "other": "Known vendor, purpose not covered above"
+  },
+  "sources": [
+    {
+      "id": "applebot",
+      "name": "Apple",
+      "vendor": "Apple",
+      "purpose": "other",
+      "list": "applebot.txt"
+    },
+    {
+      "id": "bingbot",
+      "name": "Microsoft Bing",
+      "vendor": "Microsoft",
+      "purpose": "other",
+      "list": "bingbot.txt",
+      "docs": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0"
+    },
+    {
+      "id": "duckduckbot",
+      "name": "DuckDuckGo",
+      "vendor": "DuckDuckGo",
+      "purpose": "other",
+      "list": "duckduckbot.txt",
+      "docs": "https://duckduckgo.com/duckduckgo-help-pages/results/duckduckbot"
+    },
+    {
+      "id": "facebookbot",
+      "name": "Meta",
+      "vendor": "Meta",
+      "purpose": "other",
+      "list": "facebookbot.txt",
+      "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+      "notes": "All of Meta's network (AS32934), not a crawler-specific list"
+    },
+    {
+      "id": "googlebot",
+      "name": "Google Crawler",
+      "vendor": "Google",
+      "purpose": "other",
+      "list": "googlebot.txt",
+      "docs": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+      "notes": "Built from common-crawlers.json"
+    },
+    {
+      "id": "google-special",
+      "name": "Google Special",
+      "vendor": "Google",
+      "purpose": "other",
+      "list": "google-special.txt",
+      "docs": "https://developers.google.com/search/docs/crawling-indexing/google-special-case-crawlers"
+    },
+    {
+      "id": "google-fetchers",
+      "name": "Google Fetcher",
+      "vendor": "Google",
+      "purpose": "other",
+      "list": "google-fetchers.txt",
+      "docs": "https://developers.google.com/search/docs/crawling-indexing/google-user-triggered-fetchers",
+      "notes": "Includes App Engine, Apps Script and Cloud Tasks, which fetch on behalf of Google Cloud customers"
+    },
+    {
+      "id": "google-agents",
+      "name": "Google Agent",
+      "vendor": "Google",
+      "purpose": "other",
+      "list": "google-agents.txt",
+      "docs": "https://developers.google.com/search/docs/crawling-indexing/google-user-triggered-fetchers"
+    },
+    {
+      "id": "qwantbot",
+      "name": "Qwant",
+      "vendor": "Qwant",
+      "purpose": "other",
+      "list": "qwantbot.txt"
+    },
+    {
+      "id": "yandex",
+      "name": "Yandex",
+      "vendor": "Yandex",
+      "purpose": "other",
+      "asn_names": [
+        "yandex llc"
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "purpose": "ai",
+      "list": "claude.txt"
+    },
+    {
+      "id": "duckassistbot",
+      "name": "DuckAssistBot",
+      "vendor": "DuckDuckGo",
+      "purpose": "ai",
+      "list": "duckassistbot.txt",
+      "docs": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot"
+    },
+    {
+      "id": "openai-adsbot",
+      "name": "OAI-AdsBot",
+      "vendor": "OpenAI",
+      "purpose": "ads",
+      "list": "openai-adsbot.txt",
+      "docs": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "id": "openai-chatgpt-user",
+      "name": "ChatGPT-User",
+      "vendor": "OpenAI",
+      "purpose": "ai",
+      "list": "openai-chatgpt-user.txt",
+      "docs": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "id": "openai-gptbot",
+      "name": "GPTBot",
+      "vendor": "OpenAI",
+      "purpose": "ai",
+      "list": "openai-gptbot.txt",
+      "docs": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "id": "openai-searchbot",
+      "name": "OAI-SearchBot",
+      "vendor": "OpenAI",
+      "purpose": "ai",
+      "list": "openai-searchbot.txt",
+      "docs": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "id": "perplexity-bot",
+      "name": "PerplexityBot",
+      "vendor": "Perplexity",
+      "purpose": "ai",
+      "list": "perplexity-bot.txt",
+      "docs": "https://docs.perplexity.ai/guides/bots"
+    },
+    {
+      "id": "perplexity-user",
+      "name": "Perplexity-User",
+      "vendor": "Perplexity",
+      "purpose": "ai",
+      "list": "perplexity-user.txt",
+      "docs": "https://docs.perplexity.ai/guides/bots"
+    },
+    {
+      "id": "hetrixtools",
+      "name": "HetrixTools",
+      "vendor": "HetrixTools",
+      "purpose": "monitoring",
+      "list": "hetrixtools.txt",
+      "docs": "https://docs.hetrixtools.com/uptime-monitoring-ip-addresses/"
+    },
+    {
+      "id": "pingdom",
+      "name": "Pingdom",
+      "vendor": "SolarWinds",
+      "purpose": "monitoring",
+      "list": "pingdom.txt",
+      "docs": "https://documentation.solarwinds.com/en/success_center/pingdom/content/topics/pingdom-probe-servers-ip-addresses.htm"
+    },
+    {
+      "id": "statuscake",
+      "name": "StatusCake",
+      "vendor": "StatusCake",
+      "purpose": "monitoring",
+      "list": "statuscake.txt",
+      "docs": "https://www.statuscake.com/kb/knowledge-base/what-are-your-ips/"
+    },
+    {
+      "id": "uptimerobot",
+      "name": "UptimeRobot",
+      "vendor": "UptimeRobot",
+      "purpose": "monitoring",
+      "list": "uptimerobot.txt",
+      "docs": "https://uptimerobot.com/help/locations/"
+    },
+    {
+      "id": "jetpack",
+      "name": "Jetpack",
+      "vendor": "Automattic",
+      "purpose": "integration",
+      "list": "jetpack.txt",
+      "docs": "https://jetpack.com/support/how-to-add-jetpack-ips-allowlist/"
+    },
+    {
+      "id": "stripe-webhooks",
+      "name": "Stripe",
+      "vendor": "Stripe",
+      "purpose": "integration",
+      "list": "stripe-webhooks.txt",
+      "docs": "https://stripe.com/docs/ips"
+    },
+    {
+      "id": "iframely",
+      "name": "Iframely",
+      "vendor": "Iframely",
+      "purpose": "preview",
+      "list": "iframely.txt",
+      "docs": "https://iframely.com/docs/about"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "vendor": "LinkedIn",
+      "purpose": "preview",
+      "list": "linkedin.txt",
+      "notes": "All of LinkedIn's networks (ASNs)"
+    },
+    {
+      "id": "microsoft-teams",
+      "name": "Microsoft Teams",
+      "vendor": "Microsoft",
+      "purpose": "preview",
+      "list": "microsoft-teams.txt",
+      "docs": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges"
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "vendor": "Pinterest",
+      "purpose": "preview",
+      "rdns": [
+        ".pinterest.com",
+        ".pinterestcrawler.com"
+      ],
+      "docs": "https://help.pinterest.com/en/business/article/pinterestbot",
+      "notes": "Forward-confirmed reverse DNS"
+    },
+    {
+      "id": "twitterbot",
+      "name": "Twitterbot",
+      "vendor": "X",
+      "purpose": "preview",
+      "list": "twitterbot.txt",
+      "docs": "https://developer.x.com/en/docs/x-for-websites/cards/guides/troubleshooting-cards",
+      "notes": "All of X's network (AS13414)"
+    },
+    {
+      "id": "internet-archive",
+      "name": "Internet Archive",
+      "vendor": "Internet Archive",
+      "purpose": "archive",
+      "list": "internet-archive.txt",
+      "asn_names": [
+        "internet-archive"
+      ]
+    },
+    {
+      "id": "wikimedia",
+      "name": "WikiMedia",
+      "vendor": "Wikimedia Foundation",
+      "purpose": "archive",
+      "list": "wikimedia.txt",
+      "docs": "https://meta.wikimedia.org/wiki/InternetArchiveBot/FAQ_for_sysadmins"
+    }
+  ],
+  "agents": [
+    {
+      "token": "Applebot",
+      "vendor": "Apple",
+      "purpose": "search",
+      "sources": [
+        "applebot"
+      ],
+      "notes": "Also used for Apple AI training unless opted out with the robots.txt token Applebot-Extended"
+    },
+    {
+      "token": "bingbot",
+      "vendor": "Microsoft",
+      "purpose": "search",
+      "sources": [
+        "bingbot"
+      ]
+    },
+    {
+      "token": "adidxbot",
+      "vendor": "Microsoft",
+      "purpose": "ads",
+      "sources": [
+        "bingbot"
+      ]
+    },
+    {
+      "token": "BingPreview",
+      "vendor": "Microsoft",
+      "purpose": "preview",
+      "sources": [
+        "bingbot"
+      ]
+    },
+    {
+      "token": "MicrosoftPreview",
+      "vendor": "Microsoft",
+      "purpose": "preview",
+      "sources": [
+        "bingbot"
+      ]
+    },
+    {
+      "token": "DuckDuckBot",
+      "vendor": "DuckDuckGo",
+      "purpose": "search",
+      "sources": [
+        "duckduckbot",
+        "duckassistbot"
+      ]
+    },
+    {
+      "token": "DuckAssistBot",
+      "vendor": "DuckDuckGo",
+      "purpose": "ai",
+      "sources": [
+        "duckduckbot",
+        "duckassistbot"
+      ]
+    },
+    {
+      "token": "facebookexternalhit",
+      "vendor": "Meta",
+      "purpose": "preview",
+      "sources": [
+        "facebookbot"
+      ]
+    },
+    {
+      "token": "meta-externalads",
+      "vendor": "Meta",
+      "purpose": "ads",
+      "sources": [
+        "facebookbot"
+      ]
+    },
+    {
+      "token": "meta-externalagent",
+      "vendor": "Meta",
+      "purpose": "ai",
+      "sources": [
+        "facebookbot"
+      ]
+    },
+    {
+      "token": "meta-externalfetcher",
+      "vendor": "Meta",
+      "purpose": "ai",
+      "sources": [
+        "facebookbot"
+      ]
+    },
+    {
+      "token": "meta-webindexer",
+      "vendor": "Meta",
+      "purpose": "ai",
+      "sources": [
+        "facebookbot"
+      ]
+    },
+    {
+      "token": "FacebookBot",
+      "vendor": "Meta",
+      "purpose": "ai",
+      "sources": [
+        "facebookbot"
+      ],
+      "notes": "Not on Meta's crawler page; listed by ai.robots.txt as LLM training"
+    },
+    {
+      "token": "HatchFeed",
+      "vendor": "Meta",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://agent.meta.ai",
+      "notes": "Meta AI link previews; not seen from Meta's network"
+    },
+    {
+      "token": "Googlebot",
+      "vendor": "Google",
+      "purpose": "search",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Googlebot-Image",
+      "vendor": "Google",
+      "purpose": "search",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Googlebot-Video",
+      "vendor": "Google",
+      "purpose": "search",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-InspectionTool",
+      "vendor": "Google",
+      "purpose": "search",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "GoogleOther",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "Generic crawler, e.g. internal research and development"
+    },
+    {
+      "token": "GoogleOther-Image",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "GoogleOther-Video",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-CloudVertexBot",
+      "vendor": "Google",
+      "purpose": "ai",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "AdsBot-Google",
+      "vendor": "Google",
+      "purpose": "ads",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "AdsBot-Google-Mobile",
+      "vendor": "Google",
+      "purpose": "ads",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Mediapartners-Google",
+      "vendor": "Google",
+      "purpose": "ads",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "pageburst",
+      "vendor": "Google",
+      "purpose": "ads",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-analytics-postbacks",
+      "vendor": "Google",
+      "purpose": "ads",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Storebot-Google",
+      "vendor": "Google",
+      "purpose": "search",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "Google Shopping"
+    },
+    {
+      "token": "Google-Calendar-Importer",
+      "vendor": "Google",
+      "purpose": "integration",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-Edu",
+      "vendor": "Google",
+      "purpose": "integration",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "GoogleDocs",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "Sheets IMPORTHTML and similar, on behalf of users"
+    },
+    {
+      "token": "Google-Safety",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "PlayStore-Google",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "APIs-Google",
+      "vendor": "Google",
+      "purpose": "integration",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-Site-Verification",
+      "vendor": "Google",
+      "purpose": "integration",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "FeedFetcher-Google",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "GoogleProducer",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-CWS",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "GoogleImageProxy",
+      "vendor": "Google",
+      "purpose": "preview",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "GoogleMessages",
+      "vendor": "Google",
+      "purpose": "preview",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google Web Preview",
+      "vendor": "Google",
+      "purpose": "preview",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-Lens",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-Pinpoint",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-Read-Aloud",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "google-speakr",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "Former Google-Read-Aloud token"
+    },
+    {
+      "token": "Chrome-Lighthouse",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "PageSpeed Insights, run by anyone"
+    },
+    {
+      "token": "AppEngine-Google",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "Google Cloud customer apps, not Google itself"
+    },
+    {
+      "token": "Google-Apps-Script",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "Google Cloud customer scripts, not Google itself"
+    },
+    {
+      "token": "Google-Cloud-Tasks",
+      "vendor": "Google",
+      "purpose": "other",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "Google Cloud customer tasks, not Google itself"
+    },
+    {
+      "token": "Google-GeminiNotebook",
+      "vendor": "Google",
+      "purpose": "ai",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Google-NotebookLM",
+      "vendor": "Google",
+      "purpose": "ai",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "Former Google-GeminiNotebook token"
+    },
+    {
+      "token": "GoogleAgent-URLContext",
+      "vendor": "Google",
+      "purpose": "ai",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ],
+      "notes": "Not on Google's crawler pages; seen from Google Fetcher IPs"
+    },
+    {
+      "token": "Google-Agent",
+      "vendor": "Google",
+      "purpose": "ai",
+      "sources": [
+        "googlebot",
+        "google-special",
+        "google-fetchers",
+        "google-agents"
+      ]
+    },
+    {
+      "token": "Gemini-Deep-Research",
+      "vendor": "Google",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Not on Google's crawler pages"
+    },
+    {
+      "token": "GoogleAgent-Mariner",
+      "vendor": "Google",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Not on Google's crawler pages"
+    },
+    {
+      "token": "Google-Firebase",
+      "vendor": "Google",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Google-Gemini-CLI",
+      "vendor": "Google",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Runs on the user's own machine"
+    },
+    {
+      "token": "Qwantbot",
+      "vendor": "Qwant",
+      "purpose": "search",
+      "sources": [
+        "qwantbot"
+      ]
+    },
+    {
+      "token": "YandexBot",
+      "vendor": "Yandex",
+      "purpose": "search",
+      "sources": [
+        "yandex"
+      ]
+    },
+    {
+      "token": "YandexImages",
+      "vendor": "Yandex",
+      "purpose": "search",
+      "sources": [
+        "yandex"
+      ]
+    },
+    {
+      "token": "YandexAdditional",
+      "vendor": "Yandex",
+      "purpose": "ai",
+      "sources": [
+        "yandex"
+      ]
+    },
+    {
+      "token": "YandexAdditionalBot",
+      "vendor": "Yandex",
+      "purpose": "ai",
+      "sources": [
+        "yandex"
+      ]
+    },
+    {
+      "token": "ClaudeBot",
+      "vendor": "Anthropic",
+      "purpose": "ai",
+      "sources": [
+        "claude"
+      ]
+    },
+    {
+      "token": "Claude-SearchBot",
+      "vendor": "Anthropic",
+      "purpose": "ai",
+      "sources": [
+        "claude"
+      ]
+    },
+    {
+      "token": "claude-code",
+      "name": "Claude Code",
+      "vendor": "Anthropic",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "UA is 'Claude-User (claude-code/x)'; runs on the user's own machine"
+    },
+    {
+      "token": "Claude-User",
+      "vendor": "Anthropic",
+      "purpose": "ai",
+      "sources": [
+        "claude"
+      ]
+    },
+    {
+      "token": "Claude-Agent",
+      "vendor": "Anthropic",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Claude-Web",
+      "vendor": "Anthropic",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Undocumented or obsolete"
+    },
+    {
+      "token": "anthropic-ai",
+      "vendor": "Anthropic",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Undocumented or obsolete"
+    },
+    {
+      "token": "GPTBot",
+      "vendor": "OpenAI",
+      "purpose": "ai",
+      "sources": [
+        "openai-gptbot"
+      ]
+    },
+    {
+      "token": "OAI-SearchBot",
+      "vendor": "OpenAI",
+      "purpose": "ai",
+      "sources": [
+        "openai-searchbot"
+      ]
+    },
+    {
+      "token": "ChatGPT-User",
+      "vendor": "OpenAI",
+      "purpose": "ai",
+      "sources": [
+        "openai-chatgpt-user"
+      ]
+    },
+    {
+      "token": "OAI-AdsBot",
+      "vendor": "OpenAI",
+      "purpose": "ads",
+      "sources": [
+        "openai-adsbot"
+      ]
+    },
+    {
+      "token": "ChatGPT Agent",
+      "vendor": "OpenAI",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Not on OpenAI's bots page"
+    },
+    {
+      "token": "PerplexityBot",
+      "vendor": "Perplexity",
+      "purpose": "ai",
+      "sources": [
+        "perplexity-bot"
+      ]
+    },
+    {
+      "token": "Perplexity-User",
+      "vendor": "Perplexity",
+      "purpose": "ai",
+      "sources": [
+        "perplexity-user"
+      ]
+    },
+    {
+      "token": "LinkedInBot",
+      "vendor": "LinkedIn",
+      "purpose": "preview",
+      "sources": [
+        "linkedin"
+      ]
+    },
+    {
+      "token": "Twitterbot",
+      "vendor": "X",
+      "purpose": "preview",
+      "sources": [
+        "twitterbot"
+      ]
+    },
+    {
+      "token": "Pinterestbot",
+      "vendor": "Pinterest",
+      "purpose": "preview",
+      "sources": [
+        "pinterest"
+      ]
+    },
+    {
+      "token": "OpenCode-User",
+      "name": "OpenCode",
+      "vendor": "OpenCode",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Runs on the user's own machine"
+    },
+    {
+      "token": "Muse-PersonalAgent",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "CCBot",
+      "vendor": "Common Crawl",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://commoncrawl.org/ccbot",
+      "notes": "Open web archive; main source of LLM training data. Publishes IPs, not yet in iplists"
+    },
+    {
+      "token": "Payhawk Invoice Fetching Agent",
+      "vendor": "Payhawk",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "AddSearchBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "AgentDataBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "AgentTimes",
+      "vendor": "The Agent Times",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://theagenttimes.com/about"
+    },
+    {
+      "token": "AGI Agent",
+      "vendor": "AGI, Inc",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "AI2Bot",
+      "vendor": "Ai2",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://allenai.org/crawler"
+    },
+    {
+      "token": "AI2Bot-DeepResearchEval",
+      "vendor": "Ai2",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Ai2Bot-Dolma",
+      "vendor": "Ai2",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://allenai.org/crawler"
+    },
+    {
+      "token": "aiHitBot",
+      "vendor": "aiHit",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.aihitdata.com/about"
+    },
+    {
+      "token": "AIWebIndex",
+      "vendor": "Lyrenth",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://lyrenth.com"
+    },
+    {
+      "token": "amazon-kendra",
+      "vendor": "Amazon",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "amazon-QBusiness",
+      "vendor": "Amazon",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Amazonbot",
+      "vendor": "Amazon",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Amazon publishes IPs, not yet in iplists"
+    },
+    {
+      "token": "AmazonBuyForMe",
+      "vendor": "Amazon",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://amazon.com"
+    },
+    {
+      "token": "Amzn-SearchBot",
+      "vendor": "Amazon",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Amazon publishes IPs, not yet in iplists"
+    },
+    {
+      "token": "Amzn-User",
+      "vendor": "Amazon",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Amazon publishes IPs, not yet in iplists"
+    },
+    {
+      "token": "Andibot",
+      "vendor": "Andi",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://andisearch.com/"
+    },
+    {
+      "token": "Anomura",
+      "vendor": "Direqt",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://direqt.ai"
+    },
+    {
+      "token": "ApifyBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "ApifyWebsiteContentCrawler",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Aranet-SearchBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "atlassian-bot",
+      "vendor": "Atlassian",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.atlassian.com"
+    },
+    {
+      "token": "Awario",
+      "vendor": "Awario",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "AzureAI-SearchBot",
+      "vendor": "Microsoft",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "bedrockbot",
+      "vendor": "Amazon",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://amazon.com"
+    },
+    {
+      "token": "bigsur.ai",
+      "vendor": "Big Sur AI",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "BixelBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Brightbot",
+      "vendor": "Bright Data",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "BuddyBot",
+      "vendor": "BuddyBotLearning",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.buddybotlearning.com"
+    },
+    {
+      "token": "Bytespider",
+      "vendor": "ByteDance",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "CartAI Agentic Commerce",
+      "vendor": "CartAI",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Channel3Bot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "ChatGLM-Spider",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "ClarityBot",
+      "vendor": "Clarity",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://clarity.surf"
+    },
+    {
+      "token": "CledaraBot",
+      "vendor": "Cledara",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Cloudflare-AutoRAG",
+      "vendor": "Cloudflare",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://developers.cloudflare.com/autorag"
+    },
+    {
+      "token": "CloudflareBrowserRenderingCrawler",
+      "vendor": "Cloudflare",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Codex",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Exact UA unknown"
+    },
+    {
+      "token": "cohere-ai",
+      "vendor": "Cohere",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://cohere.com"
+    },
+    {
+      "token": "cohere-training-data-crawler",
+      "vendor": "Cohere",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Cotoyogi",
+      "vendor": "ROIS",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://ds.rois.ac.jp/en_center8/en_crawler/"
+    },
+    {
+      "token": "CragCrawler",
+      "vendor": "CragSoftware",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Crawl4AI",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Scraping library run by anyone"
+    },
+    {
+      "token": "Crawlspace",
+      "vendor": "Crawlspace",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://crawlspace.dev"
+    },
+    {
+      "token": "Datenbank Crawler",
+      "vendor": "Datenbank",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "DeepSeekBot",
+      "vendor": "DeepSeek",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "DeepSeek publishes no crawler documentation"
+    },
+    {
+      "token": "Diffbot",
+      "vendor": "Diffbot",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.diffbot.com/"
+    },
+    {
+      "token": "Diffbot-User",
+      "vendor": "Diffbot",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.diffbot.com/"
+    },
+    {
+      "token": "DoubaoBot",
+      "vendor": "ByteDance",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Echobot Bot",
+      "vendor": "Echobox",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "EchoboxBot",
+      "vendor": "Echobox",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://echobox.com"
+    },
+    {
+      "token": "ElevenlabsBot",
+      "vendor": "ElevenLabs",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://elevenlabs.io"
+    },
+    {
+      "token": "ElevenlabsCrawler",
+      "vendor": "ElevenLabs",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://elevenlabs.io"
+    },
+    {
+      "token": "ERNIEBot",
+      "vendor": "Baidu",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "ExaBot",
+      "vendor": "Exa",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "ExaSearchBot",
+      "vendor": "Exa",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://exa.ai"
+    },
+    {
+      "token": "ExaUser",
+      "vendor": "Exa",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Factset_spyderbot",
+      "vendor": "Factset",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.factset.com/ai"
+    },
+    {
+      "token": "FirecrawlAgent",
+      "vendor": "Firecrawl",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Hosted and self-hosted"
+    },
+    {
+      "token": "FreeSerpAIBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "FriendlyCrawler",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "GeistHaus-PageFetcher",
+      "vendor": "GeistHaus",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "GeneralRetrievalBot",
+      "vendor": "AxionOrbital Space Inc",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Grok Bot",
+      "vendor": "xAI",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "GrokAppAndroid",
+      "vendor": "xAI",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://x.ai"
+    },
+    {
+      "token": "GrokBot",
+      "vendor": "xAI",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://x.ai",
+      "notes": "xAI publishes no crawler documentation"
+    },
+    {
+      "token": "Haiku-SearchBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "HarkBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "HenkBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Hunyuan",
+      "vendor": "Tencent",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://hunyuan.tencent.com"
+    },
+    {
+      "token": "iAskBot",
+      "vendor": "iAsk",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "iaskspider",
+      "vendor": "iAsk",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "ICC-Crawler",
+      "vendor": "NICT",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://nict.go.jp"
+    },
+    {
+      "token": "ImagesiftBot",
+      "vendor": "ImageSift",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://imagesift.com"
+    },
+    {
+      "token": "imageSpider",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "img2dataset",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://github.com/rom1504/img2dataset",
+      "notes": "Dataset tool run by anyone"
+    },
+    {
+      "token": "ISSCyberRiskCrawler",
+      "vendor": "ISS-Corporate",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://iss-cyber.com"
+    },
+    {
+      "token": "kagi-fetcher",
+      "vendor": "Kagi",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Kangaroo Bot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "KeenableBot",
+      "vendor": "Keenable",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://keenable.ai/"
+    },
+    {
+      "token": "Kimi-Agent",
+      "vendor": "Moonshot AI",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Kimi-SearchBot",
+      "vendor": "Moonshot AI",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.moonshot.ai"
+    },
+    {
+      "token": "Kimi-User",
+      "vendor": "Moonshot AI",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "KimiBot",
+      "vendor": "Moonshot AI",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.moonshot.ai"
+    },
+    {
+      "token": "KlaviyoAIBot",
+      "vendor": "Klaviyo",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.klaviyo.com"
+    },
+    {
+      "token": "KunatoCrawler",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "laion-huggingface-processor",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "LAIONDownloader",
+      "vendor": "LAION",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://laion.ai/"
+    },
+    {
+      "token": "Lightpanda",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Headless browser run by anyone"
+    },
+    {
+      "token": "Liner-User",
+      "vendor": "Liner",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "LinerBot",
+      "vendor": "Liner",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Linguee Bot",
+      "vendor": "Linguee",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.linguee.com"
+    },
+    {
+      "token": "LinkupBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Manus-User",
+      "vendor": "Butterfly Effect",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "MiniMaxAgent",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "MistralAI-Index",
+      "vendor": "Mistral AI",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Mistral reportedly publishes IPs, not yet in iplists"
+    },
+    {
+      "token": "MistralAI-Training",
+      "vendor": "Mistral AI",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://mistral.ai"
+    },
+    {
+      "token": "MistralAI-User",
+      "vendor": "Mistral AI",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Mistral reportedly publishes IPs, not yet in iplists"
+    },
+    {
+      "token": "MoonshotBot",
+      "vendor": "Moonshot AI",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.kimi.ai/"
+    },
+    {
+      "token": "Mozilla-Tabstack",
+      "vendor": "Mozilla",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "MyCentralAIScraperBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "NagetBot",
+      "vendor": "Naget",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "nbot",
+      "vendor": "NBot",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://nbot.ai"
+    },
+    {
+      "token": "netEstate Imprint Crawler",
+      "vendor": "netEstate",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "newsai",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "NovaAct",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "omgili",
+      "vendor": "Webz.io",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://webz.io/"
+    },
+    {
+      "token": "omgilibot",
+      "vendor": "Webz.io",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://webz.io/"
+    },
+    {
+      "token": "PanguBot",
+      "vendor": "Huawei",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Panscient",
+      "vendor": "Panscient",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://panscient.com"
+    },
+    {
+      "token": "PhindBot",
+      "vendor": "Phind",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.phind.com/"
+    },
+    {
+      "token": "Poggio-Citations",
+      "vendor": "Poggio",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Poseidon Research Crawler",
+      "vendor": "Poseidon Research",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.poseidonresearch.com"
+    },
+    {
+      "token": "qodercli",
+      "vendor": "Qoder",
+      "purpose": "ai",
+      "sources": [],
+      "notes": "Runs on the user's own machine"
+    },
+    {
+      "token": "QualifiedBot",
+      "vendor": "Qualified",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.qualified.com"
+    },
+    {
+      "token": "Querit-SearchBot",
+      "vendor": "Querit",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "QueritBot",
+      "vendor": "Querit",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "QuillBot",
+      "vendor": "QuillBot",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://quillbot.com"
+    },
+    {
+      "token": "QwenBot",
+      "vendor": "Alibaba",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Reflectionbot",
+      "vendor": "Reflection AI",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://reflection.ai/"
+    },
+    {
+      "token": "SBIntuitionsBot",
+      "vendor": "SB Intuitions",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.sbintuitions.co.jp/en/"
+    },
+    {
+      "token": "ScryBot",
+      "vendor": "Scry",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://scry.io/"
+    },
+    {
+      "token": "SemrushBot-OCOB",
+      "vendor": "Semrush",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.semrush.com/"
+    },
+    {
+      "token": "SemrushBot-SWA",
+      "vendor": "Semrush",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.semrush.com/"
+    },
+    {
+      "token": "Shap-User",
+      "vendor": "Parallel",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "ShapBot",
+      "vendor": "Parallel",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://parallel.ai"
+    },
+    {
+      "token": "Sidetrade indexer bot",
+      "vendor": "Sidetrade",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.sidetrade.com"
+    },
+    {
+      "token": "Sofya-User",
+      "vendor": "Sofya",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://sofya.co"
+    },
+    {
+      "token": "SofyaBot",
+      "vendor": "Sofya",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://sofya.co"
+    },
+    {
+      "token": "SunriseTranscriptionReach",
+      "vendor": "Sunrise Transcription",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.sunrisetranscription.com/"
+    },
+    {
+      "token": "TavilyBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "TerraCotta",
+      "vendor": "Ceramic AI",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://ceramic.ai/"
+    },
+    {
+      "token": "Thinkbot",
+      "vendor": "Thinkbot",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://www.thinkbot.agency"
+    },
+    {
+      "token": "TikTokSpider",
+      "vendor": "ByteDance",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Timpibot",
+      "vendor": "Timpi",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://timpi.io"
+    },
+    {
+      "token": "TongyiBot",
+      "vendor": "Alibaba",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "TwinAgent",
+      "vendor": "Twin",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "UseAI",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "VelenPublicWebCrawler",
+      "vendor": "Velen",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://velen.io"
+    },
+    {
+      "token": "WARDBot",
+      "vendor": "WEBSPARK",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "Webzio-Extended",
+      "vendor": "Webz.io",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "WRTNBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "xAI-Grok",
+      "vendor": "xAI",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://x.ai/"
+    },
+    {
+      "token": "YiBot",
+      "vendor": "01.ai",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://01.ai/"
+    },
+    {
+      "token": "YiyanBot",
+      "vendor": "Baidu",
+      "purpose": "ai",
+      "sources": []
+    },
+    {
+      "token": "YouBot",
+      "vendor": "You.com",
+      "purpose": "ai",
+      "sources": [],
+      "docs": "https://about.you.com/youchat/"
+    },
+    {
+      "token": "ZanistaBot",
+      "vendor": "",
+      "purpose": "ai",
+      "sources": []
+    }
+  ]
+}

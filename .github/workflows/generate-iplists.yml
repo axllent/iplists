@@ -80,6 +80,14 @@ jobs:
           cat $RUNNER_TEMP/duckduckbot.txt > lists/duckduckbot.txt
         continue-on-error: true
 
+      - name: DuckAssistBot # Source: https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot
+        id: duckassistbot
+        run: |
+          curl -sL https://duckduckgo.com/duckassistbot.json | jq -r '.prefixes[].ipv6Prefix,.prefixes[].ipv4Prefix | select( . != null )' | ./iplists clean > $RUNNER_TEMP/duckassistbot.txt || exit 1
+          ./iplists aggregate $RUNNER_TEMP/duckassistbot.txt -w || exit 1
+          cat $RUNNER_TEMP/duckassistbot.txt > lists/duckassistbot.txt
+        continue-on-error: true
+
       - name: FacebookBot # Source: https://developers.facebook.com/docs/sharing/webmasters/crawler/
         id: facebookbot
         run: |
@@ -110,6 +118,14 @@ jobs:
           curl -sL https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json | jq -r '.prefixes[].ipv6Prefix,.prefixes[].ipv4Prefix | select( . != null )' | ./iplists clean >> $RUNNER_TEMP/google-fetchers.txt || exit 1
           ./iplists aggregate $RUNNER_TEMP/google-fetchers.txt -w || exit 1
           cat $RUNNER_TEMP/google-fetchers.txt > lists/google-fetchers.txt
+        continue-on-error: true
+
+      - name: Google User-triggered Agents # Source: https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot
+        id: google-agents
+        run: |
+          curl -sL https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json | jq -r '.prefixes[].ipv6Prefix,.prefixes[].ipv4Prefix | select( . != null )' | ./iplists clean > $RUNNER_TEMP/google-agents.txt || exit 1
+          ./iplists aggregate $RUNNER_TEMP/google-agents.txt -w || exit 1
+          cat $RUNNER_TEMP/google-agents.txt > lists/google-agents.txt
         continue-on-error: true
 
       - name: GTT Communications Inc
@@ -150,6 +166,14 @@ jobs:
           cat $RUNNER_TEMP/internet-archive.txt > lists/internet-archive.txt
         continue-on-error: true
 
+      - name: Jetpack # Source: https://jetpack.com/support/how-to-add-jetpack-ips-allowlist/
+        id: jetpack
+        run: |
+          curl -sL https://jetpack.com/ips-v4.txt | ./iplists clean > $RUNNER_TEMP/jetpack.txt || exit 1
+          ./iplists aggregate $RUNNER_TEMP/jetpack.txt -w || exit 1
+          cat $RUNNER_TEMP/jetpack.txt > lists/jetpack.txt
+        continue-on-error: true
+
       - name: LeakIX # Source: https://scan.leakix.net/
         id: leakix
         run: |
@@ -173,7 +197,9 @@ jobs:
           cat $RUNNER_TEMP/claude.txt > lists/claude.txt
         continue-on-error: true
 
-      - name: OpenAI # Source: https://platform.openai.com/docs/gptbot
+      # Combined list of GPTBot, OAI-SearchBot and ChatGPT-User. Kept for Tripwire
+      # versions that predate services.json, which uses the per-bot lists below.
+      - name: OpenAI # Source: https://developers.openai.com/api/docs/bots
         id: openai
         run: |
           curl -sL https://openai.com/searchbot.json | jq -r '.prefixes[].ipv6Prefix,.prefixes[].ipv4Prefix | select( . != null )' | ./iplists clean > $RUNNER_TEMP/openai.txt || exit 1
@@ -181,6 +207,38 @@ jobs:
           curl -sL https://openai.com/gptbot.json | jq -r '.prefixes[].ipv6Prefix,.prefixes[].ipv4Prefix | select( . != null )' | ./iplists clean >> $RUNNER_TEMP/openai.txt || exit 1
           ./iplists aggregate $RUNNER_TEMP/openai.txt -w || exit 1
           cat $RUNNER_TEMP/openai.txt > lists/openai.txt
+        continue-on-error: true
+
+      - name: OpenAI GPTBot # Source: https://developers.openai.com/api/docs/bots
+        id: openai-gptbot
+        run: |
+          curl -sL https://openai.com/gptbot.json | jq -r '.prefixes[].ipv6Prefix,.prefixes[].ipv4Prefix | select( . != null )' | ./iplists clean > $RUNNER_TEMP/openai-gptbot.txt || exit 1
+          ./iplists aggregate $RUNNER_TEMP/openai-gptbot.txt -w || exit 1
+          cat $RUNNER_TEMP/openai-gptbot.txt > lists/openai-gptbot.txt
+        continue-on-error: true
+
+      - name: OpenAI OAI-SearchBot # Source: https://developers.openai.com/api/docs/bots
+        id: openai-searchbot
+        run: |
+          curl -sL https://openai.com/searchbot.json | jq -r '.prefixes[].ipv6Prefix,.prefixes[].ipv4Prefix | select( . != null )' | ./iplists clean > $RUNNER_TEMP/openai-searchbot.txt || exit 1
+          ./iplists aggregate $RUNNER_TEMP/openai-searchbot.txt -w || exit 1
+          cat $RUNNER_TEMP/openai-searchbot.txt > lists/openai-searchbot.txt
+        continue-on-error: true
+
+      - name: OpenAI ChatGPT-User # Source: https://developers.openai.com/api/docs/bots
+        id: openai-chatgpt-user
+        run: |
+          curl -sL https://openai.com/chatgpt-user.json | jq -r '.prefixes[].ipv6Prefix,.prefixes[].ipv4Prefix | select( . != null )' | ./iplists clean > $RUNNER_TEMP/openai-chatgpt-user.txt || exit 1
+          ./iplists aggregate $RUNNER_TEMP/openai-chatgpt-user.txt -w || exit 1
+          cat $RUNNER_TEMP/openai-chatgpt-user.txt > lists/openai-chatgpt-user.txt
+        continue-on-error: true
+
+      - name: OpenAI OAI-AdsBot # Source: https://developers.openai.com/api/docs/bots
+        id: openai-adsbot
+        run: |
+          curl -sL https://openai.com/adsbot.json | jq -r '.prefixes[].ipv6Prefix,.prefixes[].ipv4Prefix | select( . != null )' | ./iplists clean > $RUNNER_TEMP/openai-adsbot.txt || exit 1
+          ./iplists aggregate $RUNNER_TEMP/openai-adsbot.txt -w || exit 1
+          cat $RUNNER_TEMP/openai-adsbot.txt > lists/openai-adsbot.txt
         continue-on-error: true
 
       - name: Oracle # https://docs.oracle.com/en-us/iaas/Content/General/Concepts/addressranges.htm
