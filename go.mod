@@ -3,7 +3,7 @@ module iplists
 go 1.26.0
 
 require (
-	github.com/minio/minio-go/v7 v7.3.0
+	github.com/minio/minio-go/v7 v7.4.1
 	github.com/oschwald/maxminddb-golang v1.13.1
 	github.com/projectdiscovery/mapcidr v1.1.97
 	github.com/spf13/cobra v1.10.2
