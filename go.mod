@@ -7,7 +7,7 @@ require (
 	github.com/oschwald/maxminddb-golang v1.13.1
 	github.com/projectdiscovery/mapcidr v1.1.97
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/text v0.43.0
+	golang.org/x/text v0.45.0
 )
 
 require (
