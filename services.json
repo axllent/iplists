@@ -96,7 +96,7 @@
     },
     {
       "id": "claude",
-      "name": "Claude",
+      "name": "Anthropic",
       "vendor": "Anthropic",
       "purpose": "ai",
       "list": "claude.txt"
@@ -262,7 +262,7 @@
     },
     {
       "id": "wikimedia",
-      "name": "WikiMedia",
+      "name": "Wikimedia",
       "vendor": "Wikimedia Foundation",
       "purpose": "archive",
       "list": "wikimedia.txt",
