@@ -46,7 +46,7 @@
     },
     {
       "id": "googlebot",
-      "name": "Google Crawler",
+      "name": "Google",
       "vendor": "Google",
       "purpose": "other",
       "list": "googlebot.txt",
@@ -55,7 +55,7 @@
     },
     {
       "id": "google-special",
-      "name": "Google Special",
+      "name": "Google",
       "vendor": "Google",
       "purpose": "other",
       "list": "google-special.txt",
@@ -72,7 +72,7 @@
     },
     {
       "id": "google-agents",
-      "name": "Google Agent",
+      "name": "Google",
       "vendor": "Google",
       "purpose": "other",
       "list": "google-agents.txt",
@@ -111,7 +111,7 @@
     },
     {
       "id": "openai-adsbot",
-      "name": "OAI-AdsBot",
+      "name": "OpenAI",
       "vendor": "OpenAI",
       "purpose": "ads",
       "list": "openai-adsbot.txt",
@@ -119,7 +119,7 @@
     },
     {
       "id": "openai-chatgpt-user",
-      "name": "ChatGPT-User",
+      "name": "OpenAI",
       "vendor": "OpenAI",
       "purpose": "ai",
       "list": "openai-chatgpt-user.txt",
@@ -127,7 +127,7 @@
     },
     {
       "id": "openai-gptbot",
-      "name": "GPTBot",
+      "name": "OpenAI",
       "vendor": "OpenAI",
       "purpose": "ai",
       "list": "openai-gptbot.txt",
@@ -135,7 +135,7 @@
     },
     {
       "id": "openai-searchbot",
-      "name": "OAI-SearchBot",
+      "name": "OpenAI",
       "vendor": "OpenAI",
       "purpose": "ai",
       "list": "openai-searchbot.txt",
@@ -143,7 +143,7 @@
     },
     {
       "id": "perplexity-bot",
-      "name": "PerplexityBot",
+      "name": "Perplexity",
       "vendor": "Perplexity",
       "purpose": "ai",
       "list": "perplexity-bot.txt",
@@ -151,7 +151,7 @@
     },
     {
       "id": "perplexity-user",
-      "name": "Perplexity-User",
+      "name": "Perplexity",
       "vendor": "Perplexity",
       "purpose": "ai",
       "list": "perplexity-user.txt",
