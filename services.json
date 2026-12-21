@@ -21,7 +21,7 @@
     },
     {
       "id": "bingbot",
-      "name": "Microsoft Bing",
+      "name": "Microsoft",
       "vendor": "Microsoft",
       "purpose": "other",
       "list": "bingbot.txt",
@@ -103,7 +103,7 @@
     },
     {
       "id": "duckassistbot",
-      "name": "DuckAssistBot",
+      "name": "DuckDuckGo",
       "vendor": "DuckDuckGo",
       "purpose": "ai",
       "list": "duckassistbot.txt",
@@ -223,7 +223,7 @@
     },
     {
       "id": "microsoft-teams",
-      "name": "Microsoft Teams",
+      "name": "Microsoft",
       "vendor": "Microsoft",
       "purpose": "preview",
       "list": "microsoft-teams.txt",
@@ -243,7 +243,7 @@
     },
     {
       "id": "twitterbot",
-      "name": "Twitterbot",
+      "name": "X",
       "vendor": "X",
       "purpose": "preview",
       "list": "twitterbot.txt",

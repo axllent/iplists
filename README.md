@@ -18,7 +18,7 @@ A source identifies **who** a request comes from, by IP address. Each source has
 - `rdns`: hostname suffixes, matched with forward-confirmed reverse DNS
 - `asn_names`: lowercase ASN organisation names
 
-The `id` must be unique; the `name` need not be. Sources of one vendor share a name when the separate lists only matter for verifying its agents: OpenAI's and Perplexity's per-bot lists are all named `OpenAI` and `Perplexity`. Google's crawler, special-case crawler and agent lists are all `Google`; `Google Fetcher` keeps its own name because it includes fetches made on behalf of Google Cloud customers (App Engine, Apps Script, Cloud Tasks).
+The `id` must be unique; the `name` need not be. A source is named after its vendor (`OpenAI`, `Microsoft`, `X`), so a vendor's lists share one name, unless the distinction matters: `Google Fetcher` keeps its own name because it includes fetches made on behalf of Google Cloud customers (App Engine, Apps Script, Cloud Tasks). Where the product is better known than the company and the vendor has one list, the product name is used (`Pingdom`, `Jetpack`).
 
 A source's `purpose` applies when no agent decides otherwise. Single-purpose services (monitoring, webhooks, AI-only vendors) set it directly. Vendors that run several kinds of crawler from the same addresses (Google, Microsoft, Meta, Apple, DuckDuckGo, Yandex, Qwant) use `other`, and their agents set the purpose.
 
