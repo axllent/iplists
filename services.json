@@ -234,12 +234,9 @@
       "name": "Pinterest",
       "vendor": "Pinterest",
       "purpose": "preview",
-      "rdns": [
-        ".pinterest.com",
-        ".pinterestcrawler.com"
-      ],
+      "list": "pinterest.txt",
       "docs": "https://help.pinterest.com/en/business/article/pinterestbot",
-      "notes": "Forward-confirmed reverse DNS"
+      "notes": "Maintained by hand: Pinterest publishes no IP list, only its US crawler range (54.236.1.0/24) on its help page. Its non-US crawlers have no fixed range and are not covered"
     },
     {
       "id": "twitterbot",

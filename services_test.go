@@ -20,7 +20,6 @@ type manifest struct {
 		Vendor   string   `json:"vendor"`
 		Purpose  string   `json:"purpose"`
 		List     string   `json:"list"`
-		RDNS     []string `json:"rdns"`
 		ASNNames []string `json:"asn_names"`
 		Docs     string   `json:"docs"`
 		Notes    string   `json:"notes"`
@@ -76,19 +75,14 @@ func TestServicesManifest(t *testing.T) {
 		if _, ok := m.Purposes[s.Purpose]; !ok {
 			t.Errorf("source %q: unknown purpose %q", s.ID, s.Purpose)
 		}
-		if s.List == "" && len(s.RDNS) == 0 && len(s.ASNNames) == 0 {
-			t.Errorf("source %q: needs at least one of list, rdns or asn_names", s.ID)
+		if s.List == "" && len(s.ASNNames) == 0 {
+			t.Errorf("source %q: needs a list or asn_names", s.ID)
 		}
 		if s.List != "" {
 			if s.List != filepath.Base(s.List) {
 				t.Errorf("source %q: list %q must be a file name in lists/", s.ID, s.List)
 			} else if _, err := os.Stat(filepath.Join("lists", s.List)); err != nil {
 				t.Errorf("source %q: %v", s.ID, err)
-			}
-		}
-		for _, suffix := range s.RDNS {
-			if !strings.HasPrefix(suffix, ".") || suffix != strings.ToLower(suffix) {
-				t.Errorf("source %q: rdns suffix %q must be lowercase and start with a dot", s.ID, suffix)
 			}
 		}
 		for _, asn := range s.ASNNames {

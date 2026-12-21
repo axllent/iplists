@@ -15,7 +15,6 @@ While this repository is public and open source, the lists are intended for pers
 A source identifies **who** a request comes from, by IP address. Each source has an `id`, a display `name`, a `vendor`, a default `purpose`, and at least one of:
 
 - `list`: a file in [lists/](lists/)
-- `rdns`: hostname suffixes, matched with forward-confirmed reverse DNS
 - `asn_names`: lowercase ASN organisation names
 
 The `id` must be unique; the `name` need not be. A source is named after its vendor (`OpenAI`, `Microsoft`, `X`), so a vendor's lists share one name, unless the distinction matters: `Google Fetcher` keeps its own name because it includes fetches made on behalf of Google Cloud customers (App Engine, Apps Script, Cloud Tasks). Where the product is better known than the company and the vendor has one list, the product name is used (`Pingdom`, `Jetpack`).
