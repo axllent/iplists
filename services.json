@@ -1992,7 +1992,7 @@
   ],
   "ignore": [
     {
-      "match": "Facebot Twitterbot/1.0",
+      "match": "facebookexternalhit/1.1 Facebot Twitterbot/1.0",
       "notes": "iMessage and Google Messages link previews, sent from the user's device with bot names in the user agent"
     }
   ]

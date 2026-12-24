@@ -34,7 +34,7 @@ An agent's sources must belong to the same vendor as the agent. Google and DuckD
 
 ### Ignore
 
-Some apps put bot names in their user agent so that websites serve them link previews, while the request comes from the user's own device. iMessage and Google Messages, for example, send `facebookexternalhit/1.1 Facebot Twitterbot/1.0`. Each `ignore` entry has a `match` and `notes`: a user agent that contains any `match` (case-insensitive, anywhere in the string) names no agent, so it is neither verified nor fake.
+Some apps put bot names in their user agent so that websites serve them link previews, while the request comes from the user's own device. iMessage and Google Messages, for example, send `facebookexternalhit/1.1 Facebot Twitterbot/1.0`. Each `ignore` entry has a `match` and `notes`. The text a `match` covers (case-insensitive, anywhere in the string) names no agent; the rest of the user agent is still checked, so a bot name outside it is verified or fake as usual. A `match` must therefore cover every bot name the app adds.
 
 ### Purposes
 
