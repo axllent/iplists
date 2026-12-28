@@ -86,6 +86,15 @@
       "list": "qwantbot.txt"
     },
     {
+      "id": "semrush",
+      "name": "Semrush",
+      "vendor": "Semrush",
+      "purpose": "other",
+      "list": "semrush.txt",
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "Semrush's own network (AS209366), including the part of it announced by Google Cloud, plus three Site Audit addresses hosted elsewhere"
+    },
+    {
       "id": "yandex",
       "name": "Yandex",
       "vendor": "Yandex",
@@ -1826,18 +1835,84 @@
       "docs": "https://scry.io/"
     },
     {
+      "token": "SemrushBot",
+      "vendor": "Semrush",
+      "purpose": "other",
+      "sources": [
+        "semrush"
+      ],
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "General crawler"
+    },
+    {
+      "token": "SemrushBot-BA",
+      "vendor": "Semrush",
+      "purpose": "other",
+      "sources": [
+        "semrush"
+      ],
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "Backlink Audit"
+    },
+    {
+      "token": "SemrushBot-FT",
+      "vendor": "Semrush",
+      "purpose": "other",
+      "sources": [
+        "semrush"
+      ],
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "Plagiarism Checker"
+    },
+    {
       "token": "SemrushBot-OCOB",
       "vendor": "Semrush",
-      "purpose": "ai",
-      "sources": [],
-      "docs": "https://www.semrush.com/"
+      "purpose": "other",
+      "sources": [
+        "semrush"
+      ],
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "Content Toolkit (ContentShake AI)"
+    },
+    {
+      "token": "SemrushBot-SI",
+      "vendor": "Semrush",
+      "purpose": "other",
+      "sources": [
+        "semrush"
+      ],
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "On Page SEO Checker"
     },
     {
       "token": "SemrushBot-SWA",
       "vendor": "Semrush",
-      "purpose": "ai",
-      "sources": [],
-      "docs": "https://www.semrush.com/"
+      "purpose": "other",
+      "sources": [
+        "semrush"
+      ],
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "SEO Writing Assistant: checks whether URLs are accessible"
+    },
+    {
+      "token": "SiteAuditBot",
+      "vendor": "Semrush",
+      "purpose": "other",
+      "sources": [
+        "semrush"
+      ],
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "Site Audit"
+    },
+    {
+      "token": "SplitSignalBot",
+      "vendor": "Semrush",
+      "purpose": "other",
+      "sources": [
+        "semrush"
+      ],
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "SplitSignal"
     },
     {
       "token": "Shap-User",

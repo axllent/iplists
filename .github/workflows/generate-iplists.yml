@@ -282,6 +282,15 @@ jobs:
           cat $RUNNER_TEMP/qwantbot.txt > lists/qwantbot.txt
         continue-on-error: true
 
+      - name: Semrush # AS209366. Google announces 85.208.97.0/24 and 85.208.98.0/24 for Semrush, so they are pinned in case the ASN's route records change. The single IPs are Site Audit hosts (*.siteaudit.bot.semrush.com) outside the ASN
+        id: semrush
+        run: |
+          ./iplists asn-ips AS209366 > $RUNNER_TEMP/semrush.txt || exit 1
+          printf '%s\n' 85.208.97.0/24 85.208.98.0/24 46.229.173.66 46.229.173.67 46.229.173.68 >> $RUNNER_TEMP/semrush.txt
+          ./iplists aggregate $RUNNER_TEMP/semrush.txt -w || exit 1
+          cat $RUNNER_TEMP/semrush.txt > lists/semrush.txt
+        continue-on-error: true
+
       - name: StatusCake # https://www.statuscake.com/kb/knowledge-base/what-are-your-ips/
         id: statuscake
         run: |
