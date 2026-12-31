@@ -202,9 +202,10 @@
       "id": "jetpack",
       "name": "Jetpack",
       "vendor": "Automattic",
-      "purpose": "integration",
+      "purpose": "other",
       "list": "jetpack.txt",
-      "docs": "https://jetpack.com/support/how-to-add-jetpack-ips-allowlist/"
+      "docs": "https://jetpack.com/support/how-to-add-jetpack-ips-allowlist/",
+      "notes": "Shared with other WordPress.com services, e.g. the Photon image CDN and mShots"
     },
     {
       "id": "stripe-webhooks",
@@ -1017,6 +1018,16 @@
       "sources": [
         "pinterest"
       ]
+    },
+    {
+      "token": "Jetpack",
+      "vendor": "Automattic",
+      "purpose": "integration",
+      "sources": [
+        "jetpack"
+      ],
+      "docs": "https://jetpack.com/support/how-to-add-jetpack-ips-allowlist/",
+      "notes": "UA is 'Jetpack by WordPress.com'"
     },
     {
       "token": "OpenCode-User",
